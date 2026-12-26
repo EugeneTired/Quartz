@@ -2,6 +2,9 @@
 
 Лёгкое десктопное приложение для Windows (`.NET 8`, `WinForms`) для мониторинга заряда геймпадов **GameSir** (включая **G7 Pro 8K PC** по 2.4 ГГц донглу и USB) и **Xbox** (Bluetooth и USB с Play & Charge Kit).
 
+<img width="923" height="550" alt="изображение" src="https://github.com/user-attachments/assets/86d6a960-1ad0-4c8d-bcd7-7f0dd71fe64a" /> <img width="927" height="547" alt="изображение" src="https://github.com/user-attachments/assets/c0d7fdb3-33a3-4629-8db2-6ceba2d0e014" />
+
+
 ## Возможности
 
 - **Три источника данных (опрос каждые 10 секунд + события подключения/отключения):**
